@@ -1,4 +1,4 @@
-# CampusTutor
+# NearbyTutor · CampusTutor
 
 CampusTutor is a React + Vite prototype with role-based Tutor, Parent, Student, and Admin workspaces. Shared prototype records and sessions are stored in LocalStorage.
 
